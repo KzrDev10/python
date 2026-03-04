@@ -6,8 +6,4 @@ if unit.upper() == "L":
 else:
     c = weight/0.45
     print(f'You are {c} pounds')
-
-def add(x,y):
-    x = x-y
-    return x
-print(add(6,4))
+    
