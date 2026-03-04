@@ -7,7 +7,7 @@ else:
     c = weight/0.45
     print(f'You are {c} pounds')
 
-def subtract(x,y):
+def add(x,y):
     x = x-y
     return x
-print(subtract(60,4))
+print(add(6,4))
